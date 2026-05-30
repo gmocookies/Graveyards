@@ -1,0 +1,12 @@
+name: Graveyards
+version: '${project.version}'
+main: net.gmocookies.Grave.Grave
+api-version: '1.21'
+prefix: Graveyards
+authors: [gmocookies]
+description: A simple grave plugin.
+
+commands:
+  graveyards:
+    description: Main command for Graveyards.
+    usage: /<command> [reload|locate]
